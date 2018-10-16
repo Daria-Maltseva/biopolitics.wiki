@@ -1,4 +1,4 @@
-##WoS 
+## WoS 
 Daria collected data from Web of Science October 16, 2018 (manually, got 7 files) 
 
 ```
@@ -9,7 +9,7 @@ Timespan: All years. Indexes: SCI-EXPANDED, SSCI, A&HCI, CPCI-S, CPCI-SSH, BKCI-
 ```
 Then the files were merged, and we got the CompleteWoSDataBase for WoS2Pajek 
 
-##WoS2Pajek 
+## WoS2Pajek 
 We run WoS2Pajek 2.7 to get the networks for analysis in Pajek.
 ```
 Python 2.7.12 (v2.7.12:d33e0cf91556, Jun 27 2016, 15:19:22) [MSC v.1500 32 bit (Intel)] on win32
