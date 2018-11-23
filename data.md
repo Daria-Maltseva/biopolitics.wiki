@@ -123,5 +123,75 @@ finished: Tue Oct 16 16:00:05 2018
 time used:  0:03:06.426000
 ***
 ```
+## 23.11.2018 
+Илья добавил статьи, мы переделали формат в WoS - References(2), я загрузила в WoS2Pajek и получила: 
+```
+*** WoS2Pajek 1.5 
+by V. Batagelj, February 23, 2017 / March 23, 2007
 
+WoS2Pajek parameters
+WoS  dir:  C:\WoS2Pajek
+ML   dir:  c:\Python27\Lib\site-packages\MontyLingua-2.1\Python
+Proj dir:  C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Biopolitics/Extra data/Try
+WoS file:  C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Biopolitics/Extra data/References (2).txt
+MaxNum  :  100000
+step    :  10
+ISI name:  False
+clean   :  True
+keywords:  [True, True, True, False]
+titles  :  True
+index   :  True
+
+****** MontyLingua v.2.1 ******
+***** by hugo@media.mit.edu *****
+Lemmatiser OK!
+Custom Lexicon Found! Now Loading!
+Fast Lexicon Found! Now Loading!
+Lexicon OK!
+LexicalRuleParser OK!
+ContextualRuleParser OK!
+Commonsense OK!
+Semantic Interpreter OK!
+Loading Morph Dictionary!
+*********************************
+
+started: Fri Nov 23 21:38:04 2018
+
+10 : FOUCAULT_M(2006):  -  2018-11-23 21:38:05.076000
+20 : FOUCAULT_M(1978):  -  2018-11-23 21:38:05.466000
+30 : AGAMBEN_G(2002):  -  2018-11-23 21:38:05.911000
+40 : COOPER_M(2008):  -  2018-11-23 21:38:06.245000
+50 : VIRNO_P(2003):  -  2018-11-23 21:38:06.696000
+60 : PETRYNA_A(2002):  -  2018-11-23 21:38:06.995000
+63 : LATOUR_B(2012):  -  2018-11-23 21:38:07.148000
+>>> End of processing of WoS file
+number of works      =  58
+number of authors    =  35
+number of journals   =  1
+number of keywords   =  180
+number of records    =  63
+number of duplicates =  5
+clean WoS data  : clean.WoS
+works + titles  : titles.csv
+works index file: vtxIndex.txt
+
+*** FILES:
+year of publication partition: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Biopolitics/Extra data/Try\Year.clu
+described / cited only partition: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Biopolitics/Extra data/Try\DC.clu
+number of pages vector: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Biopolitics/Extra data/Try\NP.vec
+citation network: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Biopolitics/Extra data/Try\Cite.net
+works X journals network: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Biopolitics/Extra data/Try\WJ.net
+works X keywords network: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Biopolitics/Extra data/Try\WK.net
+works X authors  network: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Biopolitics/Extra data/Try\WA.net
+finished: Fri Nov 23 21:38:07 2018
+time used:  0:00:03.391000
+***
+```
+Дальше объединить массивы: 
+- wos.clean (из первой обработки) 
+- References(2) 
+- Amoore 
+- Lemke 
+- Mbembe 
+Это все? 
 
