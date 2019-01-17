@@ -256,11 +256,40 @@ Sum (all values):                    143494.0000
 ```
 We should look at them and probably include them to the hits list. 
 
-
-I have uploaded the five files to the master repository (tab "Code"): 
-(1) List - excel with short descriptions from clean.Wos 
-(2) References - descriptions of the books from Google Scolar (please, don't pay attention on the bold fon, only on the colors) 
-(3) Amoore, Lemke, Mbembe - description of articles from WoS
-I'm not sure that everything is ok, but I can update something if necessary.
-
-"References" is updated (tab "Code")
+#Топ-30 in-degree
+'''
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1         5                    557.0000   AGAMBEN_G(1998):
+         2       172                    524.0000   FOUCAULT_M(2003):
+         3       173                    426.0000   FOUCAULT_M(2007):
+         4        25                    323.0000   FOUCAULT_M(2008):1
+         5       917                    214.0000   AGAMBEN_G(2005):
+         6       174                    211.0000   FOUCAULT_M(1977):
+         7       760                    202.0000   FOUCAULT_M(2004):
+         8      2952                    193.0000   ROSE_N(2007):OWER
+         9       108                    169.0000   FOUCAULT_M(1978)1:
+        10       288                    157.0000   NEGRI_A(2000):
+        11       258                    150.0000   ESPOSITO_R(2008):
+        12       365                    148.0000   MBEMBE_A(2003)15:11
+        13       337                    140.0000   ROSE_N(1999):
+        14       227                    139.0000   RABINOW_P(2006)1:195
+        15      1169                    131.0000   FOUCAULT_M(1990)I:
+        16      1734                    120.0000   [ANONYMO(2013):
+        17      2867                    118.0000   FOUCAULT_M(2008):
+        18       398                    117.0000   BUTLER_J(2004):
+        19       282                    111.0000   LEMKE_T(2011):
+        20      1873                    103.0000   FOUCAULT_M(1997):
+        21      3190                    103.0000   DEAN_M(1999):
+        22      2798                     99.0000   FOUCAULT_M(2010):
+        23      1645                     98.0000   COOPER_M(2008):
+        24     19819                     97.0000   [ANONYMO(2009):
+        25      5079                     95.0000   BRAUN_B(2007)14:6
+        26      2842                     94.0000   AGAMBEN_G(2004):
+        27      2283                     94.0000   [ANONYMO(2012):
+        28       501                     93.0000   FOUCAULT_M(2009):
+        29      1875                     93.0000   FOUCAULT_M(2006):
+        30      9849                     93.0000   ROSE_N(2001)18:1
+--------------------------------------------------------
+Sum (all values):                    147090.0000
+'''
