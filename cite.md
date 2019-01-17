@@ -257,6 +257,7 @@ Sum (all values):                    143494.0000
 We should look at them and probably include them to the hits list. 
 
 #Топ-30 in-degree
+
 '''
       Rank    Vertex                       Value   Id
 --------------------------------------------------------
