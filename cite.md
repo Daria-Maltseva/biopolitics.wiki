@@ -256,9 +256,9 @@ Sum (all values):                    143494.0000
 ```
 We should look at them and probably include them to the hits list. 
 
-#Топ-30 in-degree
+# Топ-30 in-degree
 
-'''
+```
       Rank    Vertex                       Value   Id
 --------------------------------------------------------
          1         5                    557.0000   AGAMBEN_G(1998):
@@ -293,4 +293,5 @@ We should look at them and probably include them to the hits list.
         30      9849                     93.0000   ROSE_N(2001)18:1
 --------------------------------------------------------
 Sum (all values):                    147090.0000
-'''
+
+```
