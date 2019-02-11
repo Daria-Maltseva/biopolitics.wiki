@@ -195,3 +195,5 @@ time used:  0:00:03.391000
 - Mbembe 
 Это все? 
 
+# Второй WoS2Pajek 
+https://github.com/Daria-Maltseva/useful/wiki/Biopolitics
