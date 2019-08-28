@@ -44,11 +44,64 @@ Play macro BiCon.mcr
 Number of nodes - 3282
 Exponent: -1.0000 (by default)  - and then used all the default settings    
 
-### Multiply    
-C = n(WJ)T * S * n(WJ)
+Pajek produced the following networks: 
+`biCo`
+`biC`
+`Jaccard`
+`Hammond`
 
-WJsr - norm2 (70792) 
-Transpose   
+### Multiply    
+
+C = n(WJ)T * S * n(WJ)    
+JCoj = n(WJ)T ∗ biCoj ∗ n(WJ)     
+biCij - Jaccard coefficient 
+
+WJr - norm2 (3282) - Transpose   
 Jaccard
 1-mode to 2-mode   
 Multiply 
+```
+==============================================================================
+Multiplying networks
+==============================================================================
+ Working...
+ Lines around vertices in input networks sorted in ascending order.
+ Sorting lines........ 100.00% finished. Time spent: 0:00:13
+ Sorting lines........ 100.00% finished. Time spent: 0:00:00
+  100.00% finished.
+ Time spent:  0:00:14
+```
+Multiplied x WJr normalized 
+```
+==============================================================================
+Multiplying networks
+==============================================================================
+ Working...
+ Lines around vertices in input networks sorted in ascending order.
+ Sorting lines........ 100.00% finished. Time spent: 0:00:00
+ Sorting lines........ 100.00% finished. Time spent: 0:00:07
+  100.00% finished.
+ Time spent:  0:00:10
+```
+Resulting network: 
+```
+==============================================================================
+16. JCoj (1205)
+==============================================================================
+Number of vertices (n): 1205
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1           4908              0
+Number of lines with value#1         183431              0
+----------------------------------------------------------
+Total number of lines                188339              0
+----------------------------------------------------------
+Number of loops                         165              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.12970782
+Average Degree = 312.59585062
+```
+
