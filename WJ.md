@@ -104,4 +104,9 @@ Number of multiple lines                  0              0
 Density [loops allowed] = 0.12970782
 Average Degree = 312.59585062
 ```
+Further:     
+- delete loops    
+- delete the node "*****" (it connects different journals) 
+- look at the line velues and produce line cut 
+- look at the islands   
 
