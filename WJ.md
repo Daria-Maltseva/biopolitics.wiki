@@ -49,6 +49,7 @@ Pajek produced the following networks:
 `biC`
 `Jaccard`
 `Hammond`
+(uploaded to the <code> `bibliocoupling` folder)
 
 ### Multiply    
 
@@ -104,7 +105,9 @@ Number of multiple lines                  0              0
 Density [loops allowed] = 0.12970782
 Average Degree = 312.59585062
 ```
-Further:     
+(uploaded to the <code> `bibliocoupling` folder)
+
+Further steps:     
 - delete loops    
 - delete the node "*****" (it connects different journals) 
 - look at the line velues and produce line cut 
