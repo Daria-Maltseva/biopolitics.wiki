@@ -1,4 +1,5 @@
 # Bibliographic coupling among journals
+Read `Chapter2.pdf`(especially from p.56)    
 
 (C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Biopolitics\Data)     
 `CiteR simplif`    
