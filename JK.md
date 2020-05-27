@@ -67,6 +67,7 @@ Number of multiple lines                  0              0
 WJr norm transp as first     
 WJK norm as second     
 Multiply networks    
+`JKn`
 ```
 ==============================================================================
 Info on 2-Mode Network 6. JKn (8839)
