@@ -88,7 +88,23 @@ Number of multiple lines                  0              0
 2-Mode Network: Rows=1205, Cols=7634
 ```
 
+!! We currently have partitition done for the full network, for 10663 journals:
+```
+==============================================================================
+Info on 2-Mode Network 7. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Biopolitics\Data\WJ.net [2-Mode] (115159)
+==============================================================================
+Number of vertices (n): 115159
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                105311              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                780              0
+----------------------------------------------------------
 
+2-Mode Network: Rows=104496, Cols=10663
+```
 
 
    
