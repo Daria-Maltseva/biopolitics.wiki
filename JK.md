@@ -1,6 +1,6 @@
 # Keywords for journals    
 
-We use normalized `JKn` network (based on reduced nets): 
+We use normalized `JKn` network (based on reduced nets):      
 WJ norm transp * WK norm    
   
 `WJr simplif` 
