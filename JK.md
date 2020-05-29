@@ -173,6 +173,59 @@ Fuse vectors
 
 Vector - Info - we can see the labels (most important keywords for certain group)
 ```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1         8                      2.6364   biopolitic
+         2        55                      1.0186   health
+         3       114                      0.7685   life
+         4      1819                      0.5769   asia
+         5        59                      0.5323   public
+         6       265                      0.5050   biopower
+         7       963                      0.4876   cell
+         8       378                      0.4863   population
+         9       660                      0.3472   medicalization
+        10       367                      0.3426   disease
+        11       291                      0.3422   science
+        12       207                      0.3333   introduction
+        13      5805                      0.3333   advance
+        14       305                      0.3272   medicine
+        15      1714                      0.3220   stem
+        16       112                      0.3204   body
+        17        97                      0.3185   state
+        18        65                      0.3182   politics
+        19      1782                      0.3150   bioeconomy
+        20       689                      0.2917   crime
+        21       774                      0.2869   analysis
+        22        96                      0.2865   production
+        23      1087                      0.2837   risk
+        24       992                      0.2770   practice
+        25        37                      0.2524   biopolitical
+        26        67                      0.2484   education
+        27        83                      0.2383   work
+        28       142                      0.2381   governance
+        29       566                      0.2303   china
+        30        86                      0.2302   social
+        31       335                      0.2191   post
+        32       891                      0.2181   blood
+        33       433                      0.2159   century
+        34       219                      0.2101   psychiatry
+        35       134                      0.1991   policy
+        36       960                      0.1937   brazil
+        37      1040                      0.1917   common
+        38      3967                      0.1880   experimental
+        39       884                      0.1880   singapore
+        40      5974                      0.1880   developmental
+        41      1665                      0.1870   regulation
+        42       383                      0.1678   perspective
+        43      7441                      0.1667   corporealize
+        44      3556                      0.1667   labyrinth
+        45      3555                      0.1667   dangerousness
+        46      7047                      0.1667   bioinformatic
+        47      3192                      0.1667   bring
+        48      6148                      0.1667   sequence
+        49       382                      0.1667   datum
+        50      2908                      0.1667   criminal
+```
  
 ### Geography - 2 
 `Journal_five_groups_NEW.clu`       
@@ -199,7 +252,6 @@ Fuse vectors
 Vector - Info - we can see the labels (most important keywords for certain group)
 ```
       Rank    Vertex                       Value   Id
---------------------------------------------------------
          1        16                     12.7779   biopolitic
          2        76                      7.3100   geography
          3        73                      5.8501   politics
@@ -250,7 +302,6 @@ Vector - Info - we can see the labels (most important keywords for certain group
         48      1245                      0.8149   europe
         49       572                      0.8093   economy
         50        87                      0.7880   identity
---------------------------------------------------------
 Sum (all values):                       263.5000
 ```
 ### Sociology and Anthropology - 3 
@@ -278,7 +329,6 @@ Fuse vectors
 Vector - Info - we can see the labels (most important keywords for certain group)
 ```
       Rank    Vertex                       Value   Id
---------------------------------------------------------
          1        17                     28.4375   biopolitic
          2        74                      5.6076   politics
          3       385                      5.0072   security
@@ -329,7 +379,6 @@ Vector - Info - we can see the labels (most important keywords for certain group
         48       216                      0.9035   introduction
         49       258                      0.9000   evolution
         50       438                      0.8990   climate
---------------------------------------------------------
 Sum (all values):                       331.0000
 ```
 
@@ -358,7 +407,6 @@ Fuse vectors
 Vector - Info - we can see the labels (most important keywords for certain group)
 ```
       Rank    Vertex                       Value   Id
---------------------------------------------------------
          1         9                      5.4014   biopolitic
          2        66                      1.7897   politics
          3        56                      1.3723   health
@@ -409,7 +457,6 @@ Vector - Info - we can see the labels (most important keywords for certain group
         48       435                      0.3000   india
         49       384                      0.2994   perspective
         50       554                      0.2950   subjectivity
---------------------------------------------------------
 Sum (all values):                        90.0000
 ```
 ### Philosophy - 5    
@@ -437,7 +484,6 @@ Fuse vectors
 Vector - Info - we can see the labels (most important keywords for certain group)
 ```
       Rank    Vertex                       Value   Id
---------------------------------------------------------
          1        10                      7.2580   biopolitic
          2        38                      2.2694   foucault
          3       116                      1.5375   life
@@ -488,7 +534,6 @@ Vector - Info - we can see the labels (most important keywords for certain group
         48      1466                      0.2768   sacer
         49      1340                      0.2714   aid
         50       350                      0.2667   brain
---------------------------------------------------------
 Sum (all values):                        70.0000
 ```
 Line values: 
